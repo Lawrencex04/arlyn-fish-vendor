@@ -1,0 +1,87 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background:
+    linear-gradient(rgba(10, 61, 98, 0.55), rgba(10, 61, 98, 0.55)),
+    url("isda.jpg") center / cover fixed no-repeat;
+  color: #12333f;
+}
+
+header {
+  background:
+    linear-gradient(rgba(10, 61, 98, 0.65), rgba(10, 61, 98, 0.65)),
+    url("isda.jpg") center / cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 80px 16px;
+}
+
+header h1 { margin: 0 0 8px; font-size: 34px; }
+header p { margin: 0; font-size: 18px; }
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 24px;
+  background: #25d366;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  text-decoration: none;
+  border-radius: 30px;
+}
+
+main { max-width: 700px; margin: 0 auto; padding: 24px 16px; }
+
+section {
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 { margin-top: 0; color: #0a3d62; }
+
+.isda {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #e3eef3;
+}
+.isda:last-child { border-bottom: none; }
+
+.presyo { color: #0b6e99; font-weight: bold; }
+
+footer { text-align: center; padding: 20px; color: #5b7a86; }
+
+footer {
+  background: #0a3d62;
+  color: white;
+  text-align: center;
+  padding: 28px 16px;
+  margin-top: 30px;
+}
+
+.mga-contact {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px 24px;
+  margin: 0 0 14px;
+}
+
+.mga-contact a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.15);
+  padding: 10px 16px;
+  border-radius: 24px;
+}
+
+.mga-contact a:hover { background: rgba(255, 255, 255, 0.3); }
+
+footer p { margin: 0; color: white; font-weight: bold; font-size: 18px; }
